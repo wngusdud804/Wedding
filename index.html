@@ -84,7 +84,7 @@ a{color:inherit}
     radial-gradient(120% 80% at 50% 40%,rgba(24,5,7,0) 45%,rgba(24,5,7,.42) 100%)}
 
 /* revealed words */
-.cover-words{position:absolute;left:0;right:0;bottom:calc(env(safe-area-inset-bottom,0px) + 92px);
+.cover-words{position:absolute;left:0;right:0;bottom:calc(env(safe-area-inset-bottom,0px) + 112px);
   z-index:3;text-align:center;padding:0 22px;color:#FFF7EA;
   opacity:0;transform:translateY(16px);
   transition:opacity .9s ease .8s,transform 1.1s cubic-bezier(.2,.7,.2,1) .8s}
@@ -102,12 +102,12 @@ a{color:inherit}
   letter-spacing:.28em;color:#FFFBF1;text-shadow:0 2px 12px rgba(12,2,3,.95)}
 .cw-venue{margin-top:7px;font-size:11.4px;letter-spacing:.16em;color:#EFDFC4;
   text-shadow:0 2px 10px rgba(12,2,3,.9)}
-.scroll-hint{position:absolute;left:0;right:0;bottom:calc(env(safe-area-inset-bottom,0px) + 20px);
+.scroll-hint{position:absolute;left:0;right:0;bottom:calc(env(safe-area-inset-bottom,0px) + 14px);
   z-index:3;display:flex;flex-direction:column;align-items:center;gap:7px;color:#EAD8BA;
   opacity:0;transition:opacity .9s ease 1.1s}
 .cover.open .scroll-hint{opacity:1}
 .scroll-hint span{font-family:'Cormorant',serif;font-weight:600;font-size:8px;letter-spacing:.44em}
-.scroll-hint i{display:block;width:1px;height:26px;background:linear-gradient(rgba(240,220,186,.9),rgba(240,220,186,0));
+.scroll-hint i{display:block;width:1px;height:20px;background:linear-gradient(rgba(240,220,186,.9),rgba(240,220,186,0));
   animation:bob 2.6s ease-in-out infinite}
 @keyframes bob{0%,100%{transform:translateY(0);opacity:.4}50%{transform:translateY(6px);opacity:1}}
 
