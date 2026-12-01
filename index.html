@@ -1135,6 +1135,11 @@ a{color:inherit}
     m.addEventListener('click',function(e){ if(e.target===m) closeModal(m); });
     $$('[data-close]',m).forEach(function(b){ b.addEventListener('click',function(){ closeModal(m); }); });
   });
+  document.addEventListener('keydown',function(e){
+    if(e.key!=='Escape') return;
+    var open=document.querySelector('.modal.on');
+    if(open) closeModal(open);
+  });
   $('#rsvpOpen').addEventListener('click',function(){ openModal($('#rsvpModal')); });
 
   function seg(root){
