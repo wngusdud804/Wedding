@@ -973,10 +973,6 @@ a{color:inherit}
     cover.classList.add('open');
     document.documentElement.classList.remove('lock');
     $('#coverTap').setAttribute('tabindex','-1');
-    setTimeout(function(){
-      var c=$('#curtain');
-      if(c) c.style.display='none';          /* free the paint cost after the reveal */
-    },2200);
   }
   window.__openCurtain=openCurtain;
 
