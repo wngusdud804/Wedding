@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" width="640" height="380">
+<defs>
+  <filter id="mSh" x="-25%" y="-25%" width="155%" height="170%">
+    <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#5A3A22" flood-opacity=".26"/>
+  </filter>
+  <linearGradient id="mBg" x1="0" y1="0" x2="0.4" y2="1">
+    <stop offset="0" stop-color="#F6EEDD"/><stop offset="1" stop-color="#EEE1CB"/>
+  </linearGradient>
+  <linearGradient id="mRoad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#E7DAC1"/><stop offset="1" stop-color="#DFCFB3"/>
+  </linearGradient>
+  <linearGradient id="mGold" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#EBD69F"/><stop offset=".5" stop-color="#C6A452"/><stop offset="1" stop-color="#9C7B2F"/>
+  </linearGradient>
+</defs>
+
+<rect x="0" y="0" width="640" height="380" fill="url(#mBg)"/>
+<rect x="7" y="7" width="626" height="366" fill="none" stroke="#D8C6A6" stroke-width="1"/>
+
+<g stroke="#E4D5BA" stroke-width="1" opacity=".8">
+  <path d="M40 60H600M40 140H600M40 288H600"/>
+  <path d="M104 30V350M228 30V350M392 30V350M520 30V350"/>
+</g>
+
+<!-- 길주로 -->
+<path d="M-10 268C120 260 258 276 386 262 484 251 566 264 650 254"
+      fill="none" stroke="url(#mRoad)" stroke-width="36" stroke-linecap="round"/>
+<path d="M-10 268C120 260 258 276 386 262 484 251 566 264 650 254"
+      fill="none" stroke="#C9B492" stroke-width="1.6" stroke-dasharray="12 11" opacity=".85"/>
+<text x="52" y="246" font-family="Georgia,serif" font-size="15" fill="#A28E6D" letter-spacing="7">GILJU-RO</text>
+
+<!-- 세이브존 -->
+<g filter="url(#mSh)">
+  <rect x="358" y="72" width="204" height="112" rx="3" fill="#FBF4E4" stroke="#CDB68F"/>
+  <rect x="364" y="78" width="192" height="100" fill="none" stroke="#DDCBAC" stroke-dasharray="3 3"/>
+</g>
+<text x="460" y="118" text-anchor="middle" font-family="Georgia,serif" font-size="17" fill="#6B5744" letter-spacing="3">SAVEZONE</text>
+<text x="460" y="140" text-anchor="middle" font-family="Georgia,serif" font-size="10.5" fill="#9A846B" letter-spacing="2.6">RABIEBELLE · 9F</text>
+<text x="460" y="160" text-anchor="middle" font-family="Georgia,serif" font-size="9.5" fill="#B39C80" letter-spacing="1.4">OPERA HALL</text>
+
+<!-- 별 마커 -->
+<g transform="translate(460,214)" filter="url(#mSh)">
+  <path d="M0-30.5 8-11 29-9.5 13 4 18 25 0 13.5-18 25-13 4-29-9.5-8-11Z" fill="#FBF4E4"/>
+  <path d="M0-22.5 5.8-8 21.4-7 9.4 3 13.2 18.2 0 9.9-13.2 18.2-9.4 3-21.4-7-5.8-8Z" fill="url(#mGold)" stroke="#8E6F2C" stroke-width="1"/>
+</g>
+<path d="M460 240V262" stroke="#8E6F2C" stroke-width="1.4" stroke-dasharray="3 3"/>
+
+<!-- 상동역 -->
+<g transform="translate(148,290)" filter="url(#mSh)">
+  <circle r="13" fill="#FBF4E4" stroke="#8E6F2C" stroke-width="2.4"/>
+  <circle r="4.6" fill="#5A1118"/>
+</g>
+<text x="148" y="330" text-anchor="middle" font-family="Georgia,serif" font-size="12.5" fill="#7A6449" letter-spacing="2.4">SANGDONG STN.</text>
+<text x="148" y="348" text-anchor="middle" font-family="Georgia,serif" font-size="9" fill="#A99277" letter-spacing="2.2">LINE 7 · EXIT 7,8</text>
+
+<text x="596" y="348" text-anchor="end" font-family="Georgia,serif" font-size="9" fill="#B7A288" letter-spacing="2.4">RABIEBELLE</text>
+</svg>
