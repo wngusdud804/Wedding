@@ -164,7 +164,7 @@ a{color:inherit}
 .cover.open .valance{transform:translateY(-108%)}
 
 /* heart spotlight */
-.heartlight{position:absolute;left:50%;top:17.5%;width:86%;max-width:352px;z-index:3;
+.heartlight{position:absolute;left:50%;top:18.5%;width:72%;max-width:300px;z-index:3;
   transform:translateX(-50%);mix-blend-mode:screen;
   transition:opacity .6s ease,transform 1s ease}
 .heartlight svg{display:block;width:100%;height:auto;overflow:visible}
@@ -560,38 +560,24 @@ a{color:inherit}
     <div class="heartlight">
       <svg viewBox="0 0 300 300" aria-hidden="true">
         <defs>
-          <radialGradient id="hlAmb" cx="50%" cy="48%" r="50%">
-            <stop offset="0" stop-color="#FFB9CB" stop-opacity=".42"/>
-            <stop offset="60%" stop-color="#E8738C" stop-opacity=".14"/>
-            <stop offset="100%" stop-color="#C33B57" stop-opacity="0"/>
+          <radialGradient id="hlFill" cx="50%" cy="34%" r="64%">
+            <stop offset="0" stop-color="#FFE7EE" stop-opacity=".86"/>
+            <stop offset="40%" stop-color="#FCBACA" stop-opacity=".74"/>
+            <stop offset="74%" stop-color="#F093AB" stop-opacity=".44"/>
+            <stop offset="100%" stop-color="#D9697F" stop-opacity=".1"/>
           </radialGradient>
-          <radialGradient id="hlOuter" cx="50%" cy="44%" r="52%">
-            <stop offset="0" stop-color="#FFD2DF" stop-opacity=".62"/>
-            <stop offset="55%" stop-color="#F296AC" stop-opacity=".3"/>
-            <stop offset="100%" stop-color="#D9536A" stop-opacity="0"/>
-          </radialGradient>
-          <radialGradient id="hlCore" cx="50%" cy="40%" r="48%">
-            <stop offset="0" stop-color="#FFF0F4" stop-opacity=".62"/>
-            <stop offset="34%" stop-color="#FFC6D6" stop-opacity=".62"/>
-            <stop offset="70%" stop-color="#F49CB0" stop-opacity=".4"/>
-            <stop offset="100%" stop-color="#E97D93" stop-opacity="0"/>
-          </radialGradient>
-          <filter id="hlBlurWide" x="-50%" y="-50%" width="200%" height="200%">
-            <feGaussianBlur stdDeviation="18"/>
+          <filter id="hlSoft" x="-30%" y="-30%" width="160%" height="160%">
+            <feGaussianBlur stdDeviation="3"/>
           </filter>
-          <filter id="hlBlur" x="-40%" y="-40%" width="180%" height="180%">
-            <feGaussianBlur stdDeviation="11"/>
-          </filter>
-          <filter id="hlBlur2" x="-40%" y="-40%" width="180%" height="180%">
-            <feGaussianBlur stdDeviation="3.4"/>
+          <filter id="hlHalo" x="-50%" y="-50%" width="200%" height="200%">
+            <feGaussianBlur stdDeviation="15"/>
           </filter>
         </defs>
         <g class="hl-beat">
-          <ellipse cx="150" cy="150" rx="150" ry="150" fill="url(#hlAmb)" filter="url(#hlBlurWide)"/>
           <path d="M150 273C69 216 12 165 12 99 12 54 45 24 87 24c28 0 51.6 13.8 63 37.8C161.4 37.8 185 24 213 24c42 0 75 30 75 75 0 66-57 117-138 174z"
-                fill="url(#hlOuter)" filter="url(#hlBlur)"/>
+                fill="none" stroke="#F7AABE" stroke-opacity=".3" stroke-width="30" filter="url(#hlHalo)"/>
           <path d="M150 273C69 216 12 165 12 99 12 54 45 24 87 24c28 0 51.6 13.8 63 37.8C161.4 37.8 185 24 213 24c42 0 75 30 75 75 0 66-57 117-138 174z"
-                fill="url(#hlCore)" filter="url(#hlBlur2)"/>
+                fill="url(#hlFill)" filter="url(#hlSoft)"/>
         </g>
       </svg>
     </div>
