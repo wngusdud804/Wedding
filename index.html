@@ -387,8 +387,9 @@ a{color:inherit}
 .acc-h .t{display:flex;align-items:baseline;gap:10px}
 .acc-h .t small{font-family:'Cormorant',serif;font-weight:700;font-size:8px;letter-spacing:.34em;
   color:var(--gold-d);text-transform:uppercase}
-.acc-h .c{color:var(--gold-d);font-size:14px;transition:transform .35s}
-.acc.on .acc-h .c{transform:rotate(180deg)}
+.acc-h .c{width:7px;height:7px;border-right:1.2px solid var(--gold-d);border-bottom:1.2px solid var(--gold-d);
+  transform:rotate(45deg) translateY(-2px);margin-right:3px;transition:transform .35s;flex:0 0 auto}
+.acc.on .acc-h .c{transform:rotate(-135deg) translateY(-2px)}
 .acc-b{display:grid;grid-template-rows:0fr;transition:grid-template-rows .4s ease}
 .acc.on .acc-b{grid-template-rows:1fr}
 .acc-b>div{overflow:hidden}
@@ -802,7 +803,7 @@ a{color:inherit}
     <p class="copy rv" style="margin-bottom:22px">따뜻한 마음만으로 충분합니다.<br>부득이한 경우에만 아래를 참고해 주세요.</p>
 
     <div class="acc rv" data-acc>
-      <button class="acc-h"><span class="t"><small>Groom</small> 신랑측</span><span class="c">⌄</span></button>
+      <button class="acc-h"><span class="t"><small>Groom</small> 신랑측</span><span class="c" aria-hidden="true"></span></button>
       <div class="acc-b"><div><div class="acc-in">
         <div class="person">
           <p class="nm">고광일<small>신랑</small></p>
@@ -818,7 +819,7 @@ a{color:inherit}
     </div>
 
     <div class="acc rv" data-acc>
-      <button class="acc-h"><span class="t"><small>Bride</small> 신부측</span><span class="c">⌄</span></button>
+      <button class="acc-h"><span class="t"><small>Bride</small> 신부측</span><span class="c" aria-hidden="true"></span></button>
       <div class="acc-b"><div><div class="acc-in">
         <div class="person">
           <p class="nm">주현영<small>신부</small></p>
