@@ -84,7 +84,7 @@ a{color:inherit}
     radial-gradient(120% 80% at 50% 40%,rgba(24,5,7,0) 45%,rgba(24,5,7,.42) 100%)}
 
 /* revealed words */
-.cover-words{position:absolute;left:0;right:0;bottom:calc(env(safe-area-inset-bottom,0px) + 74px);
+.cover-words{position:absolute;left:0;right:0;bottom:calc(env(safe-area-inset-bottom,0px) + 92px);
   z-index:3;text-align:center;padding:0 22px;color:#FFF7EA;
   opacity:0;transform:translateY(16px);
   transition:opacity 1s ease .55s,transform 1.2s cubic-bezier(.2,.7,.2,1) .55s}
@@ -98,8 +98,8 @@ a{color:inherit}
   margin:0 .18em;position:relative;top:-.08em}
 .cw-kr{margin-top:5px;font-family:'MyeongjoB',serif;font-size:12px;letter-spacing:.34em;
   color:#F0E2C8;text-shadow:0 2px 10px rgba(12,2,3,.9)}
-.cw-date{margin-top:17px;font-family:'Cormorant',serif;font-weight:600;font-size:10.4px;
-  letter-spacing:.3em;color:#FFFAEE;text-shadow:0 2px 12px rgba(12,2,3,.9)}
+.cw-date{margin-top:17px;font-family:'Cormorant',serif;font-weight:600;font-size:11.2px;
+  letter-spacing:.28em;color:#FFFBF1;text-shadow:0 2px 12px rgba(12,2,3,.95)}
 .cw-venue{margin-top:7px;font-size:11.4px;letter-spacing:.16em;color:#EFDFC4;
   text-shadow:0 2px 10px rgba(12,2,3,.9)}
 .scroll-hint{position:absolute;left:0;right:0;bottom:calc(env(safe-area-inset-bottom,0px) + 20px);
@@ -147,23 +147,24 @@ a{color:inherit}
   background:linear-gradient(180deg,rgba(255,196,190,0),rgba(255,196,190,.34) 22%,rgba(255,196,190,.14) 70%,rgba(255,196,190,0))}
 .pl .seam::after{right:0}
 .pr .seam::after{left:0}
+.panel .seam::after{opacity:.75}
 
 /* valance */
-.valance{position:absolute;top:0;left:-2%;right:-2%;height:19%;z-index:2;
+.valance{position:absolute;top:0;left:-2%;right:-2%;height:15.5%;z-index:2;
   background-color:#530D14;
   background-image:
     repeating-linear-gradient(90deg,rgba(0,0,0,.46) 0px,rgba(0,0,0,.10) 9px,rgba(255,210,205,.09) 18px,rgba(0,0,0,.30) 27px,rgba(0,0,0,.48) 34px,rgba(0,0,0,.12) 42px),
     linear-gradient(180deg,rgba(12,0,2,.55),rgba(12,0,2,0) 55%,rgba(12,0,2,.4));
-  -webkit-mask-image:radial-gradient(circle 34px at 34px 100%,transparent 33px,#000 34px);
-  -webkit-mask-size:68px 100%;-webkit-mask-repeat:repeat-x;-webkit-mask-position:center bottom;
-  mask-image:radial-gradient(circle 34px at 34px 100%,transparent 33px,#000 34px);
-  mask-size:68px 100%;mask-repeat:repeat-x;mask-position:center bottom;
+  -webkit-mask-image:radial-gradient(circle 23px at 23px 100%,transparent 22px,#000 23px);
+  -webkit-mask-size:46px 100%;-webkit-mask-repeat:repeat-x;-webkit-mask-position:center bottom;
+  mask-image:radial-gradient(circle 23px at 23px 100%,transparent 22px,#000 23px);
+  mask-size:46px 100%;mask-repeat:repeat-x;mask-position:center bottom;
   filter:drop-shadow(0 12px 18px rgba(8,0,1,.5));
   transition:transform 1.35s cubic-bezier(.66,0,.3,1)}
 .cover.open .valance{transform:translateY(-108%)}
 
 /* heart spotlight */
-.heartlight{position:absolute;left:50%;top:21%;width:78%;max-width:320px;z-index:3;
+.heartlight{position:absolute;left:50%;top:17.5%;width:86%;max-width:352px;z-index:3;
   transform:translateX(-50%);mix-blend-mode:screen;
   transition:opacity .6s ease,transform 1s ease}
 .heartlight svg{display:block;width:100%;height:auto;overflow:visible}
@@ -175,13 +176,13 @@ a{color:inherit}
 .curtain-words{position:absolute;left:0;right:0;top:60%;z-index:5;text-align:center;padding:0 26px;
   transition:opacity .3s ease;color:#FFF3E4}
 .cover.open .curtain-words{opacity:0}
-.curtain-words .k1{font-family:'Cormorant',serif;font-weight:600;font-size:8.4px;letter-spacing:.5em;
-  color:var(--gold-l);text-transform:uppercase}
+.curtain-words .k1{font-family:'Cormorant',serif;font-weight:600;font-size:9px;letter-spacing:.5em;
+  color:#EBD3A2;text-transform:uppercase;text-shadow:0 1px 8px rgba(20,2,4,.7)}
 .curtain-words .k2{margin-top:14px;font-family:'Parisienne',cursive;font-size:clamp(23px,6.6vw,27px);
   line-height:1.4;color:#FFF9EE;text-shadow:0 2px 14px rgba(20,2,4,.7)}
 .curtain-words .k2 span{color:var(--gold-l);font-size:.86em;margin:0 .1em}
-.curtain-words .k3{margin-top:12px;font-family:'Cormorant',serif;font-weight:600;font-size:9.4px;
-  letter-spacing:.36em;color:rgba(245,226,200,.86)}
+.curtain-words .k3{margin-top:12px;font-family:'Cormorant',serif;font-weight:600;font-size:10px;
+  letter-spacing:.34em;color:rgba(250,235,212,.94);text-shadow:0 1px 8px rgba(20,2,4,.7)}
 .tap-hint{position:absolute;left:0;right:0;bottom:calc(env(safe-area-inset-bottom,0px) + 40px);z-index:5;
   display:flex;flex-direction:column;align-items:center;gap:12px;
   transition:opacity .3s ease}
@@ -218,15 +219,17 @@ a{color:inherit}
   border-block:1px solid rgba(198,164,82,.28);margin-top:10px}
 .lace-in>.sc{font-size:27px;margin-bottom:14px}
 .lace-in .copy{font-size:13.2px;line-height:2.12}
-.clip{position:absolute;left:50%;top:-17px;transform:translateX(-50%);width:31px;height:48px;
-  z-index:4;filter:drop-shadow(0 3px 4px rgba(70,36,14,.4))}
+.clip{position:absolute;left:50%;top:-18px;transform:translateX(-50%);width:34px;height:53px;
+  z-index:4;filter:drop-shadow(0 3px 4px rgba(70,36,14,.42))}
+.lace-end{position:absolute;left:9px;right:9px;bottom:4px;height:7px;pointer-events:none;opacity:.8;
+  background:radial-gradient(circle at 50% 0,#FFFDF6 3.4px,transparent 3.9px) 0 0/11px 7px repeat-x}
 .parents{display:flex;align-items:flex-start;justify-content:center;margin:6px 0 4px}
-.p-side{flex:1;text-align:center;padding:0 6px}
+.p-side{flex:1;text-align:center;padding:0 4px}
 .p-div{width:1px;align-self:stretch;background:linear-gradient(180deg,transparent,rgba(198,164,82,.55),transparent)}
 .p-role{font-family:'Cormorant',serif;font-weight:700;font-size:8px;letter-spacing:.4em;color:var(--gold-d)}
-.p-name{margin-top:9px;font-size:11.6px;letter-spacing:.06em;color:var(--ink2);line-height:1.9}
-.p-name em{font-style:normal;font-size:10px;color:var(--ink3)}
-.p-child{margin-top:3px;font-family:'MyeongjoB',serif;font-size:16px;letter-spacing:.24em;color:var(--ink)}
+.p-name{margin-top:8px;font-size:11.2px;letter-spacing:.02em;color:var(--ink2);white-space:nowrap;line-height:1.8}
+.p-rel{font-size:9.4px;color:var(--ink3);letter-spacing:.14em;line-height:1.7}
+.p-child{margin-top:2px;font-family:'MyeongjoB',serif;font-size:16px;letter-spacing:.24em;color:var(--ink)}
 .lace-in .sc.sm{font-size:22px;margin-top:16px;color:var(--wine2)}
 
 /* mom letter */
@@ -271,7 +274,7 @@ a{color:inherit}
 
 /* ───────────── 03 story : heart locket ───────────── */
 .story{background:var(--cream)}
-.locket{display:flex;flex-direction:column;align-items:center;margin:6px auto 0;padding:0}
+.locket{display:flex;flex-direction:column;align-items:center;margin:6px auto 0;padding:0 0 34px;position:relative}
 .lk-body{position:relative;width:min(66vw,246px);aspect-ratio:1/.94;perspective:900px;
   filter:drop-shadow(0 18px 24px rgba(58,20,12,.3))}
 .lk-glow{position:absolute;inset:-16%;border-radius:50%;
@@ -298,17 +301,17 @@ a{color:inherit}
 .lk-line{position:absolute;inset:8%;z-index:2;pointer-events:none}
 .lk-line path{fill:none;stroke:rgba(96,68,20,.5);stroke-width:1.1}
 .lk-engrave{position:absolute;inset:0;z-index:3;display:flex;align-items:center;justify-content:center;
-  font-family:'Parisienne',cursive;font-size:19px;color:rgba(84,58,16,.72);letter-spacing:.04em;
-  text-shadow:0 1px 0 rgba(255,246,214,.7);padding-top:2px}
+  font-family:'Parisienne',cursive;font-size:21px;color:rgba(78,52,12,.8);letter-spacing:.04em;
+  text-shadow:0 1px 0 rgba(255,246,214,.75);padding-top:2px}
 .lk-hinge{position:absolute;left:1%;top:50%;transform:translateY(-50%);width:6px;height:26%;
   background:linear-gradient(180deg,#E4CA8F,#9A7A2E);border-radius:4px;z-index:4;
   box-shadow:0 0 4px rgba(70,40,10,.5)}
 .locket.on .lk-lid{transform:rotateY(-158deg)}
-.lk-hint{margin-top:26px;font-family:'Cormorant',serif;font-weight:600;font-size:8.4px;
+.lk-hint{margin-top:22px;font-family:'Cormorant',serif;font-weight:600;font-size:8.4px;
   letter-spacing:.44em;color:var(--gold-d);text-transform:uppercase;text-align:center;
   transition:opacity .4s}
 .locket.on .lk-hint{opacity:0}
-.lk-cap{margin-top:8px;font-family:'Parisienne',cursive;font-size:22px;color:var(--wine2);
+.lk-cap{position:absolute;left:0;right:0;bottom:0;margin:0;font-family:'Parisienne',cursive;font-size:22px;color:var(--wine2);
   text-align:center;opacity:0;transform:translateY(6px);transition:.7s ease .5s}
 .locket.on .lk-cap{opacity:1;transform:none}
 .locket{cursor:pointer;outline:none;-webkit-user-select:none;user-select:none}
@@ -557,31 +560,38 @@ a{color:inherit}
     <div class="heartlight">
       <svg viewBox="0 0 300 300" aria-hidden="true">
         <defs>
-          <radialGradient id="hlOuter" cx="50%" cy="46%" r="52%">
-            <stop offset="0" stop-color="#FFE7EE" stop-opacity=".55"/>
-            <stop offset="45%" stop-color="#F5A9BC" stop-opacity=".28"/>
+          <radialGradient id="hlAmb" cx="50%" cy="48%" r="50%">
+            <stop offset="0" stop-color="#FFB9CB" stop-opacity=".42"/>
+            <stop offset="60%" stop-color="#E8738C" stop-opacity=".14"/>
+            <stop offset="100%" stop-color="#C33B57" stop-opacity="0"/>
+          </radialGradient>
+          <radialGradient id="hlOuter" cx="50%" cy="44%" r="52%">
+            <stop offset="0" stop-color="#FFD2DF" stop-opacity=".62"/>
+            <stop offset="55%" stop-color="#F296AC" stop-opacity=".3"/>
             <stop offset="100%" stop-color="#D9536A" stop-opacity="0"/>
           </radialGradient>
-          <radialGradient id="hlCore" cx="50%" cy="42%" r="50%">
-            <stop offset="0" stop-color="#FFFBFA" stop-opacity=".95"/>
-            <stop offset="38%" stop-color="#FFD8E2" stop-opacity=".78"/>
-            <stop offset="72%" stop-color="#F4A2B6" stop-opacity=".36"/>
+          <radialGradient id="hlCore" cx="50%" cy="40%" r="48%">
+            <stop offset="0" stop-color="#FFF0F4" stop-opacity=".62"/>
+            <stop offset="34%" stop-color="#FFC6D6" stop-opacity=".62"/>
+            <stop offset="70%" stop-color="#F49CB0" stop-opacity=".4"/>
             <stop offset="100%" stop-color="#E97D93" stop-opacity="0"/>
           </radialGradient>
+          <filter id="hlBlurWide" x="-50%" y="-50%" width="200%" height="200%">
+            <feGaussianBlur stdDeviation="18"/>
+          </filter>
           <filter id="hlBlur" x="-40%" y="-40%" width="180%" height="180%">
-            <feGaussianBlur stdDeviation="7"/>
+            <feGaussianBlur stdDeviation="11"/>
           </filter>
           <filter id="hlBlur2" x="-40%" y="-40%" width="180%" height="180%">
-            <feGaussianBlur stdDeviation="2.4"/>
+            <feGaussianBlur stdDeviation="3.4"/>
           </filter>
         </defs>
         <g class="hl-beat">
+          <ellipse cx="150" cy="150" rx="150" ry="150" fill="url(#hlAmb)" filter="url(#hlBlurWide)"/>
           <path d="M150 273C69 216 12 165 12 99 12 54 45 24 87 24c28 0 51.6 13.8 63 37.8C161.4 37.8 185 24 213 24c42 0 75 30 75 75 0 66-57 117-138 174z"
                 fill="url(#hlOuter)" filter="url(#hlBlur)"/>
           <path d="M150 273C69 216 12 165 12 99 12 54 45 24 87 24c28 0 51.6 13.8 63 37.8C161.4 37.8 185 24 213 24c42 0 75 30 75 75 0 66-57 117-138 174z"
-                fill="url(#hlCore)" filter="url(#hlBlur2)" opacity=".92"/>
-          <path d="M150 273C69 216 12 165 12 99 12 54 45 24 87 24c28 0 51.6 13.8 63 37.8C161.4 37.8 185 24 213 24c42 0 75 30 75 75 0 66-57 117-138 174z"
-                fill="none" stroke="#FFE9EF" stroke-opacity=".5" stroke-width="1.6" filter="url(#hlBlur)"/>
+                fill="url(#hlCore)" filter="url(#hlBlur2)"/>
         </g>
       </svg>
     </div>
@@ -630,13 +640,15 @@ a{color:inherit}
         <div class="parents">
           <div class="p-side">
             <p class="p-role">Groom</p>
-            <p class="p-name">고영호 · 김정숙 <em>의 아들</em></p>
+            <p class="p-name">고영호 · 김정숙</p>
+            <p class="p-rel">의 아들</p>
             <p class="p-child">광일</p>
           </div>
           <div class="p-div" aria-hidden="true"></div>
           <div class="p-side">
             <p class="p-role">Bride</p>
-            <p class="p-name">주범섭 · 조미숙 <em>의 딸</em></p>
+            <p class="p-name">주범섭 · 조미숙</p>
+            <p class="p-rel">의 딸</p>
             <p class="p-child">현영</p>
           </div>
         </div>
@@ -644,6 +656,7 @@ a{color:inherit}
         <div class="hr" style="margin:18px 0 0"></div>
         <p class="sc sm">Love Always</p>
       </div>
+      <span class="lace-end" aria-hidden="true"></span>
     </figure>
 
     <div class="letter rv">
@@ -702,7 +715,7 @@ a{color:inherit}
           </svg>
           <span class="lk-engrave">G &amp; H</span>
         </span>
-        <span class="lk-hinge" aria-hidden="true"></span>
+        <span class="lk-hinge" aria-hidden="true" style="display:none"></span>
       </div>
       <p class="lk-hint">Tap to open the locket</p>
       <p class="lk-cap">Same Daycare · Different Class</p>
