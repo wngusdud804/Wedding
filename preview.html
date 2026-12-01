@@ -27,6 +27,13 @@
         if (cur) cur.style.display = 'none';
       }
       Array.prototype.forEach.call(d.querySelectorAll('.rv'), function(e){ e.classList.add('in'); });
+      if (q.get('slow')) {
+        var st = d.createElement('style');
+        st.textContent = '.panel{transition:transform 8s linear!important}' +
+          '.valance{transition:transform 6s linear!important}' +
+          '.cover-words{transition:opacity 3s linear!important}';
+        d.head.appendChild(st);
+      }
       setTimeout(function(){
         if (sec) {
           var el = d.getElementById(sec);
