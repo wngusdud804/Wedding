@@ -48,7 +48,7 @@
 <!-- 상동역 -->
 <g transform="translate(148,290)" filter="url(#mSh)">
   <circle r="13" fill="#FBF4E4" stroke="#8E6F2C" stroke-width="2.4"/>
-  <circle r="4.6" fill="#5A1118"/>
+  <circle r="4.6" fill="#3B4739"/>
 </g>
 <text x="148" y="330" text-anchor="middle" font-family="Georgia,serif" font-size="12.5" fill="#7A6449" letter-spacing="2.4">SANGDONG STN.</text>
 <text x="148" y="348" text-anchor="middle" font-family="Georgia,serif" font-size="9" fill="#A99277" letter-spacing="2.2">LINE 7 · EXIT 7,8</text>
