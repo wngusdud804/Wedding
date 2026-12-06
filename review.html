@@ -14,6 +14,7 @@
   var q=new URLSearchParams(location.search);
   f.addEventListener('load',function(){
     var d=f.contentDocument, w=f.contentWindow;
+    var st=d.createElement('style'); st.textContent='html{scrollbar-width:none}html::-webkit-scrollbar{display:none}'; d.head.appendChild(st);
     var open=q.get('open'), sec=q.get('sec'), lk=q.get('locket'), idx=q.getAll('pick');
     function doSec(){
       if(sec){ var el=d.getElementById(sec); if(el) el.scrollIntoView({block:'start'}); }
