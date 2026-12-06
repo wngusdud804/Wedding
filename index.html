@@ -182,10 +182,12 @@ a{color:inherit}
 .cover.open .seam{opacity:0}
 
 /* vellum band printed with the names */
-.vellum{position:absolute;left:50%;top:46.5%;transform:translate(-50%,-50%);
-  width:min(86%,312px);padding:34px 16px 30px;text-align:center;z-index:5;
-  background:radial-gradient(74% 66% at 50% 50%,
-    rgba(252,248,240,.95) 0 44%,rgba(252,248,240,.72) 62%,rgba(252,248,240,.30) 82%,rgba(252,248,240,0) 100%);
+.vellum{position:absolute;left:50%;top:57%;transform:translate(-50%,-50%);
+  width:min(94%,340px);padding:40px 12px 36px;text-align:center;z-index:5;
+  background:linear-gradient(180deg,rgba(252,248,240,0) 0%,rgba(252,248,240,.82) 20%,
+    rgba(252,248,240,.88) 78%,rgba(252,248,240,0) 100%);
+  -webkit-mask-image:linear-gradient(90deg,rgba(0,0,0,0) 0%,#000 15%,#000 85%,rgba(0,0,0,0) 100%);
+  mask-image:linear-gradient(90deg,rgba(0,0,0,0) 0%,#000 15%,#000 85%,rgba(0,0,0,0) 100%);
   transition:opacity .55s ease}
 .cover.open .vellum{opacity:0}
 .v-k1{font-family:var(--f-en);font-weight:600;font-size:8.6px;letter-spacing:.5em;
