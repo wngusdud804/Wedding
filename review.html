@@ -2,31 +2,36 @@
 <html lang="ko"><head><meta charset="utf-8">
 <title>review rig</title>
 <style>
-  html,body{margin:0;background:#26292c}
+  html,body{margin:0;background:#26292c;overflow:hidden}
+  /* 405 wide: the invitation lays out at 390 because 15px is the scrollbar */
   #f{display:block;border:0;width:405px;height:844px;background:#fff}
 </style>
 </head>
 <body>
-<iframe id="f" src="index.html"></iframe>
+<iframe id="f"></iframe>
 <script>
 (function(){
   var f=document.getElementById('f');
   var q=new URLSearchParams(location.search);
+  var src='index.html?t='+Date.now();
   f.addEventListener('load',function(){
     var d=f.contentDocument, w=f.contentWindow;
-    var st=d.createElement('style'); st.textContent='html{scrollbar-width:none}html::-webkit-scrollbar{display:none}'; d.head.appendChild(st);
-    var open=q.get('open'), sec=q.get('sec'), lk=q.get('locket'), idx=q.getAll('pick');
-    function doSec(){
-      if(sec){ var el=d.getElementById(sec); if(el) el.scrollIntoView({block:'start'}); }
-      if(lk){ var l=d.getElementById('locket'); if(l && !l.classList.contains('on')) l.click(); }
-      if(idx.length){ var ac=d.querySelectorAll('[data-acc]'); if(ac[idx[0]]) ac[idx[0]].querySelector('.acc-h').click(); }
-    }
+    if(!d || !d.getElementById('cover')) return;
+    var st=d.createElement('style');
+    st.textContent='html{scrollbar-width:none}';
+    d.head.appendChild(st);
+    var open=q.get('open'), sec=q.get('sec'), lk=q.get('locket'), acc=q.get('acc');
     setTimeout(function(){
       if(open){ var t=d.getElementById('coverTap'); if(t) t.click(); }
-      setTimeout(doSec, open?2600:120);
-    },900);
-    window.__rig={doc:d,win:w};
+      setTimeout(function(){
+        if(sec){ var el=d.getElementById(sec); if(el) el.scrollIntoView({block:'start'}); }
+        if(acc){ var a=d.querySelectorAll('[data-acc]')[+acc]; if(a){ var h=a.querySelector('.acc-h'); if(h) h.click(); } }
+        if(lk){ var l=d.getElementById('locket'); if(l && !l.classList.contains('on')) l.click(); }
+      }, open?2500:120);
+    },1000);
   });
+  f.src=src;
+  window.__rig=f;
 })();
 </script>
 </body></html>
