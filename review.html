@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<title>review rig</title>
+<style>
+  html,body{margin:0;background:#26292c}
+  #f{display:block;border:0;width:390px;height:844px;background:#fff}
+</style>
+</head>
+<body>
+<iframe id="f" src="index.html"></iframe>
+<script>
+(function(){
+  var f=document.getElementById('f');
+  var q=new URLSearchParams(location.search);
+  f.addEventListener('load',function(){
+    var d=f.contentDocument, w=f.contentWindow;
+    var open=q.get('open'), sec=q.get('sec'), lk=q.get('locket'), idx=q.getAll('pick');
+    function doSec(){
+      if(sec){ var el=d.getElementById(sec); if(el) el.scrollIntoView({block:'start'}); }
+      if(lk){ var l=d.getElementById('locket'); if(l && !l.classList.contains('on')) l.click(); }
+      if(idx.length){ var ac=d.querySelectorAll('[data-acc]'); if(ac[idx[0]]) ac[idx[0]].querySelector('.acc-h').click(); }
+    }
+    setTimeout(function(){
+      if(open){ var t=d.getElementById('coverTap'); if(t) t.click(); }
+      setTimeout(doSec, open?2600:120);
+    },900);
+    window.__rig={doc:d,win:w};
+  });
+})();
+</script>
+</body></html>
