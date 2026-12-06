@@ -20,11 +20,13 @@
     var st=d.createElement('style');
     st.textContent='html{scrollbar-width:none}';
     d.head.appendChild(st);
-    var open=q.get('open'), sec=q.get('sec'), lk=q.get('locket'), acc=q.get('acc');
+    var open=q.get('open'), sec=q.get('sec'), lk=q.get('locket'), acc=q.get('acc'), el=q.get('el'), off=q.get('off');
     setTimeout(function(){
       if(open){ var t=d.getElementById('coverTap'); if(t) t.click(); }
       setTimeout(function(){
-        if(sec){ var el=d.getElementById(sec); if(el) el.scrollIntoView({block:'start'}); }
+        if(sec){ var e1=d.getElementById(sec); if(e1) e1.scrollIntoView({block:'start'}); }
+        if(el){ var e2=d.querySelector(el); if(e2) e2.scrollIntoView({block:'center'}); }
+        if(off){ w.scrollBy(0,+off); }
         if(acc){ var a=d.querySelectorAll('[data-acc]')[+acc]; if(a){ var h=a.querySelector('.acc-h'); if(h) h.click(); } }
         if(lk){ var l=d.getElementById('locket'); if(l && !l.classList.contains('on')) l.click(); }
       }, open?2500:120);

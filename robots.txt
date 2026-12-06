@@ -1,2 +1,2 @@
 User-agent: *
-Disallow: /rig.html
+Disallow: /rig2.html
