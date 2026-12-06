@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#721819">
 <meta property="og:title" content="고광일 · 주현영 — 2027. 03. 06">
 <meta property="og:description" content="2027년 3월 6일 토요일 낮 12시 · 부천 세이브존 라비에벨 오페라홀">
-<meta property="og:image" content="https://wngusdud804.github.io/Wedding/assets/web/photos/01.jpg">
+<meta property="og:image" content="https://wngusdud804.github.io/Wedding/assets/web/og-hero.jpg">
 <meta property="og:url" content="https://wngusdud804.github.io/Wedding/">
 <meta property="og:type" content="website">
 <style>
@@ -72,57 +72,30 @@ a{color:inherit;text-decoration:none}
 .head .en{font-family:var(--en);font-size:44px;line-height:.92;font-weight:400;letter-spacing:.01em}
 .head .kr{margin-top:8px;font-size:11px;letter-spacing:.24em;opacity:.78;font-weight:400}
 
-/* ── 1. hero ─────────────────────────────────────── */
-.hero{position:relative;height:100svh;min-height:560px;background:#2a0a0a;overflow:hidden}
-.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 28%}
-.hero .scrim{position:absolute;inset:0;background:linear-gradient(to bottom,rgba(30,6,7,.18) 0%,rgba(30,6,7,0) 30%,rgba(30,6,7,.06) 52%,rgba(30,6,7,.62) 100%)}
-.hero .cap{position:absolute;left:0;right:0;bottom:62px;text-align:center;color:var(--ivory)}
-.hero .cap .top{font-size:8px;letter-spacing:.42em;opacity:.82;text-indent:.42em}
-.hero .cap .nm{font-family:var(--en);font-size:36px;line-height:1;margin:7px 0 9px;letter-spacing:.02em}
-.hero .cap .dt{font-size:9.5px;letter-spacing:.22em;opacity:.88}
-.hero .cue{position:absolute;left:50%;bottom:20px;transform:translateX(-50%);width:1px;height:26px;
-  background:linear-gradient(to bottom,rgba(247,242,229,0),rgba(247,242,229,.75));animation:cue 2.6s ease-in-out infinite}
-@keyframes cue{0%,100%{opacity:.25;transform:translateX(-50%) translateY(-4px)}50%{opacity:.95;transform:translateX(-50%) translateY(3px)}}
+/* ── 1. hero (미리캔버스 대문사진: 글자·하트가 이미지에 포함) ── */
+.hero{position:relative;background:#f4f3ea;overflow:hidden}
+.hero img{display:block;width:100%;height:auto}
 
 /* ── 2. our wedding day ──────────────────────────── */
 .wedding{text-align:center}
 .wedding .head{margin-bottom:24px}
 .wedding .names{font-size:11.5px;letter-spacing:.2em;opacity:.72;margin-top:10px}
 
-.datecard{position:relative;width:86%;max-width:330px;margin:0 auto 34px;transform:rotate(-3deg);
-  padding:34px 20px 30px;background:var(--ivory-3);
-  box-shadow:0 18px 30px -18px rgba(0,0,0,.7),0 1px 0 rgba(255,255,255,.6) inset;
-  color:var(--burgundy)}
-.datecard::before{content:"";position:absolute;inset:9px;border:1px dotted rgba(114,24,25,.65);pointer-events:none}
-.datecard::after{content:"";position:absolute;inset:0;pointer-events:none;
-  background:
-    radial-gradient(circle at 0 0,var(--burgundy) 0 6px,transparent 6.5px),
-    radial-gradient(circle at 100% 0,var(--burgundy) 0 6px,transparent 6.5px),
-    radial-gradient(circle at 0 100%,var(--burgundy) 0 6px,transparent 6.5px),
-    radial-gradient(circle at 100% 100%,var(--burgundy) 0 6px,transparent 6.5px);
-  opacity:.55}
-.datecard .l1{font-size:12.5px;letter-spacing:.02em;font-weight:500}
-.datecard .l2{font-size:15px;font-weight:600;margin-top:2px;letter-spacing:.04em}
-.datecard .l3{margin-top:16px;font-size:11px;line-height:1.8;opacity:.9}
-.datecard .l3 b{display:block;font-size:12.5px;font-weight:600;letter-spacing:.02em}
+.datecard{width:88%;max-width:340px;margin:0 auto 34px;transform:rotate(-2deg);
+  filter:drop-shadow(0 16px 20px rgba(0,0,0,.5))}
+.datecard img{width:100%;height:auto;display:block}
 
 .parents{font-size:12px;line-height:2.05;color:var(--muted-d)}
 .parents .row{margin-top:2px}
 .parents b{color:var(--ivory);font-weight:600;font-size:12.5px;margin:0 3px}
 .parents .who{opacity:.9}
 
-.locket{margin:34px auto 6px;width:100%;max-width:392px;filter:drop-shadow(0 16px 18px rgba(0,0,0,.45))}
-.locket svg{width:100%;height:auto;display:block}
+.locket{margin:32px auto 6px;width:100%;max-width:392px;filter:drop-shadow(0 16px 18px rgba(0,0,0,.45))}
+.locket img{width:100%;height:auto;display:block}
 
-.quote{margin-top:30px}
-.strip{display:block;width:fit-content;margin:0 auto 12px;padding:11px 20px;
-  background:url('assets/torn-paper.webp') center/100% 100% no-repeat;
-  font-family:var(--pen);font-size:16px;line-height:1.5;color:#3a2a20;letter-spacing:.01em}
-.strip.s1{transform:rotate(-1.4deg) translateX(-8px)}
-.strip.s2{transform:rotate(.9deg) translateX(6px);font-size:16.5px}
-.strip.s3{transform:rotate(-.8deg) translateX(-3px)}
-.strip.s4{transform:rotate(1.2deg) translateX(10px)}
-.quote .src{margin-top:14px;font-size:10.5px;letter-spacing:.06em;color:var(--muted-d);font-style:italic;font-family:'Times New Roman',serif}
+.quote{margin:34px auto 0;width:100%;max-width:368px}
+.quote img{width:100%;height:auto;display:block;filter:drop-shadow(0 10px 12px rgba(0,0,0,.35))}
+.quote .src{margin-top:16px;font-size:10.5px;letter-spacing:.06em;color:var(--muted-d);font-style:italic;font-family:'Times New Roman',serif}
 
 /* ── 3. decorative photo ─────────────────────────── */
 .deco{position:relative;background:#2a0a0a}
@@ -134,13 +107,12 @@ a{color:inherit;text-decoration:none}
 .frame{position:relative;background:var(--ivory);padding:26px 20px;margin-top:4px;
   box-shadow:0 24px 36px -26px rgba(0,0,0,.8),0 1px 0 rgba(255,255,255,.5) inset}
 .frame::before{content:"";position:absolute;inset:10px;border:1px solid rgba(114,24,25,.16);pointer-events:none}
-.stamps{display:grid;grid-template-columns:1fr 1fr;gap:16px 12px;align-items:center;padding:6px 2px}
-.stamp{position:relative;display:block;width:100%;padding:0;border:0;background:none;
-  transform:rotate(var(--r,0deg));transition:transform .35s ease;filter:drop-shadow(0 8px 10px rgba(86,30,24,.22))}
-.stamp img{width:100%;height:auto;display:block}
+.stamps{display:grid;grid-template-columns:repeat(3,1fr);gap:10px 6px;align-items:stretch;padding:6px 2px}
+.stamp{position:relative;display:flex;align-items:center;justify-content:center;width:100%;aspect-ratio:3/4;
+  padding:0;border:0;background:none;
+  transform:rotate(var(--r,0deg));transition:transform .35s ease;filter:drop-shadow(0 6px 8px rgba(86,30,24,.25))}
+.stamp img{max-width:100%;max-height:100%;width:auto;height:auto;display:block}
 .stamp:active{transform:rotate(var(--r,0deg)) scale(.985)}
-.stamp.wide{grid-column:1 / -1;width:88%;margin:0 auto}
-.stamp.solo{grid-column:1 / -1;width:56%;margin:0 auto}
 .stamp:nth-child(3n){--r:-2.2deg}
 .stamp:nth-child(3n+1){--r:1.8deg}
 .stamp:nth-child(3n+2){--r:-1.1deg}
@@ -202,19 +174,20 @@ a{color:inherit;text-decoration:none}
 .detail{padding-left:0;padding-right:0}
 .detail .head{padding:0 26px}
 .cards{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;
-  padding:14px calc((100% - 76%) / 2) 26px;scrollbar-width:none}
+  padding:16px 5% 28px;scrollbar-width:none}
 .cards::-webkit-scrollbar{display:none}
-.card{flex:0 0 76%;scroll-snap-align:center;background:var(--ivory-3);color:var(--burgundy);
-  transform:rotate(var(--r,0deg));box-shadow:0 22px 30px -22px rgba(0,0,0,.85);
-  border-radius:2px;overflow:hidden}
-.card .ph{position:relative;overflow:hidden;background:#e6ddc9}
-.card .ph img{width:100%;height:172px;object-fit:cover;object-position:50% 40%}
-.card .ph::after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 1px rgba(0,0,0,.06)}
-.card .bd{padding:18px 18px 22px;text-align:center}
-.card .no{font-family:var(--en);font-size:15px;letter-spacing:.06em;opacity:.6;line-height:1}
-.card h3{margin-top:5px;font-size:12.5px;font-weight:600;letter-spacing:.14em}
-.card p{margin-top:9px;font-size:11.5px;line-height:1.85;color:var(--muted-l)}
-.card p b{font-weight:600;color:var(--burgundy)}
+.card{position:relative;flex:0 0 86%;scroll-snap-align:center;background:none;
+  transform:rotate(var(--r,0deg));filter:drop-shadow(0 16px 20px rgba(0,0,0,.5))}
+.card .paper{width:100%;height:auto;display:block}
+.card .txt{position:absolute;left:var(--tx);top:var(--ty);width:var(--tw);height:var(--th);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#2c1f1a}
+.card .no{font-family:var(--en);font-size:14px;line-height:1;letter-spacing:.08em;color:rgba(114,24,25,.72)}
+.card h3{margin-top:3px;font-size:11.5px;font-weight:600;letter-spacing:.2em;color:#721819}
+.card p{margin-top:7px;font-size:10.6px;line-height:1.8;color:#2c1f1a}
+.card p b{font-weight:600;color:#721819}
+.card .txt.tight .no{font-size:11px}
+.card .txt.tight h3{font-size:10px;margin-top:1px;letter-spacing:.16em}
+.card .txt.tight p{margin-top:5px;font-size:9px;line-height:1.68}
 .dots{display:flex;justify-content:center;gap:7px;margin-top:2px}
 .dots button{width:6px;height:6px;border-radius:3px;background:var(--muted-d);opacity:.45;transition:.3s}
 .dots button.on{width:20px;opacity:1;background:var(--ivory-2)}
@@ -262,8 +235,8 @@ a{color:inherit;text-decoration:none}
 /* ── bgm ─────────────────────────────────────────── */
 .bgm{position:fixed;top:calc(env(safe-area-inset-top,0px) + 14px);right:14px;z-index:40;
   width:36px;height:36px;opacity:.9;border-radius:50%;display:flex;align-items:center;justify-content:center;
-  background:rgba(247,242,229,.9);color:var(--burgundy);backdrop-filter:blur(6px);
-  box-shadow:0 6px 14px -6px rgba(0,0,0,.5),0 0 0 1px rgba(114,24,25,.18)}
+  background:rgba(255,252,244,.94);color:var(--burgundy);backdrop-filter:blur(6px);
+  box-shadow:0 6px 14px -6px rgba(0,0,0,.45),0 0 0 1px rgba(114,24,25,.26)}
 @media (min-width:520px){.bgm{right:calc(50% - 240px + 14px)}}
 .bgm svg{width:12px;height:12px;display:block}
 .bgm .i-pause{display:none}
@@ -321,14 +294,8 @@ a{color:inherit;text-decoration:none}
 
   <!-- 1. 대문사진 -->
   <section class="hero" id="top">
-    <img src="assets/web/photos/01.jpg" alt="고광일과 주현영의 웨딩 사진" fetchpriority="high">
-    <div class="scrim"></div>
-    <div class="cap">
-      <p class="top">THE WEDDING OF</p>
-      <p class="nm">Gwangil &amp; Hyunyoung</p>
-      <p class="dt">2027. 03. 06 SAT 12:00</p>
-    </div>
-    <span class="cue" aria-hidden="true"></span>
+    <img src="assets/web/hero-miricanvas.webp"
+         alt="결혼합니다 · Together, always · 신랑 고광일 · 신부 주현영" fetchpriority="high">
   </section>
 
   <!-- 2. Our Wedding Day -->
@@ -340,9 +307,8 @@ a{color:inherit;text-decoration:none}
     </div>
 
     <div class="datecard rv">
-      <p class="l1">2027년 03월 06일 토요일</p>
-      <p class="l2">오후 12시</p>
-      <p class="l3"><b>부천 세이브존 라비에벨</b>오페라홀 · 9층</p>
+      <img src="assets/web/date-card-doily.webp"
+           alt="2027년 3월 6일 토요일 오후 12시 · 부천 라비에벨 오페라홀" decoding="async">
     </div>
 
     <div class="parents rv">
@@ -350,47 +316,18 @@ a{color:inherit;text-decoration:none}
       <p class="row">주범섭 · 조미숙 <span class="who">의 딸</span> <b>현영</b></p>
     </div>
 
-    <div class="locket rv" aria-label="어린 시절과 지금의 두 사람">
-      <svg viewBox="0 0 400 300" role="img" aria-hidden="true">
-        <defs>
-          <linearGradient id="silver" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0" stop-color="#fbf7ec"/><stop offset=".25" stop-color="#d8cfba"/>
-            <stop offset=".5" stop-color="#f6f1e3"/><stop offset=".72" stop-color="#bfb49b"/>
-            <stop offset="1" stop-color="#efe8d7"/>
-          </linearGradient>
-          <clipPath id="heartA"><path d="M50 89C22 69 2 51 2 29 2 13 13 3 27 3c10 0 18 5 23 14 5-9 13-14 23-14 14 0 25 10 25 26 0 22-20 40-48 60z"/></clipPath>
-          <clipPath id="heartB"><path d="M50 89C22 69 2 51 2 29 2 13 13 3 27 3c10 0 18 5 23 14 5-9 13-14 23-14 14 0 25 10 25 26 0 22-20 40-48 60z"/></clipPath>
-          <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
-            <feDropShadow dx="0" dy="8" stdDeviation="7" flood-color="#160404" flood-opacity=".45"/>
-          </filter>
-        </defs>
-        <g filter="url(#soft)">
-          <g transform="translate(18,104) rotate(-7 75 67) scale(1.5)">
-            <image href="assets/web/photos/childhood.jpg" x="0" y="0" width="100" height="90" preserveAspectRatio="xMidYMid slice" clip-path="url(#heartA)"/>
-            <path d="M50 89C22 69 2 51 2 29 2 13 13 3 27 3c10 0 18 5 23 14 5-9 13-14 23-14 14 0 25 10 25 26 0 22-20 40-48 60z"
-                  fill="none" stroke="url(#silver)" stroke-width="7.5"/>
-            <path d="M50 89C22 69 2 51 2 29 2 13 13 3 27 3c10 0 18 5 23 14 5-9 13-14 23-14 14 0 25 10 25 26 0 22-20 40-48 60z"
-                  fill="none" stroke="#fffaf0" stroke-opacity=".55" stroke-width="1.1"/>
-          </g>
-          <g transform="translate(158,52) rotate(4 100 90) scale(2)">
-            <image href="assets/web/photos/p27.jpg" x="0" y="0" width="100" height="90" preserveAspectRatio="xMidYMin slice" clip-path="url(#heartB)"/>
-            <path d="M50 89C22 69 2 51 2 29 2 13 13 3 27 3c10 0 18 5 23 14 5-9 13-14 23-14 14 0 25 10 25 26 0 22-20 40-48 60z"
-                  fill="none" stroke="url(#silver)" stroke-width="6"/>
-            <path d="M50 89C22 69 2 51 2 29 2 13 13 3 27 3c10 0 18 5 23 14 5-9 13-14 23-14 14 0 25 10 25 26 0 22-20 40-48 60z"
-                  fill="none" stroke="#fffaf0" stroke-opacity=".55" stroke-width="1"/>
-          </g>
-        </g>
-      </svg>
+    <div class="locket rv">
+      <img src="assets/web/locket-silver.webp"
+           alt="두 사람의 얼굴이 담긴 실버 하트 로켓" decoding="async">
     </div>
 
     <div class="quote rv">
-      <p class="strip s1">세상의 냉기를 막아주는</p>
-      <p class="strip s2">서로의 안식처가 되어주기로 했습니다.</p>
-      <p class="strip s3">그 약속이 영원이 되는 날,</p>
-      <p class="strip s4">저희의 증인이 되어주세요.</p>
+      <img src="assets/web/quote-strips.webp"
+           alt="그 안식처에서는 계피냄새가 났고, 어설픈 언어유희와 서투른 라임으로 만들어진 안식처의 벽은 점점 더 높이 쌓여 올라가 세상의 냉기를 막아주었다." decoding="async">
       <p class="src">「물고기는 존재하지 않는다」 中</p>
     </div>
   </section>
+
 
   <!-- 3. 장식 이미지 -->
   <section class="deco">
@@ -410,29 +347,29 @@ a{color:inherit;text-decoration:none}
       <div class="stamps" id="stamps">
         <button class="stamp" data-i="0" style="--r:-1.6deg" aria-label="사진 1 크게 보기"><img src="assets/stamps/stamp-p01.webp" alt="" loading="lazy"></button>
         <button class="stamp" data-i="1" style="--r:1.9deg" aria-label="사진 2 크게 보기"><img src="assets/stamps/stamp-p02.webp" alt="" loading="lazy"></button>
-        <button class="stamp wide" data-i="2" style="--r:-1.1deg" aria-label="사진 3 크게 보기"><img src="assets/stamps/stamp-p03.webp" alt="" loading="lazy"></button>
+        <button class="stamp" data-i="2" style="--r:-1.1deg" aria-label="사진 3 크게 보기"><img src="assets/stamps/stamp-p03.webp" alt="" loading="lazy"></button>
         <button class="stamp" data-i="3" style="--r:1.2deg" aria-label="사진 4 크게 보기"><img src="assets/stamps/stamp-p04.webp" alt="" loading="lazy"></button>
         <button class="stamp" data-i="4" style="--r:-2.1deg" aria-label="사진 5 크게 보기"><img src="assets/stamps/stamp-p05.webp" alt="" loading="lazy"></button>
         <button class="stamp" data-i="5" style="--r:0.8deg" aria-label="사진 6 크게 보기"><img src="assets/stamps/stamp-p06.webp" alt="" loading="lazy"></button>
         <button class="stamp" data-i="6" style="--r:-1.2deg" aria-label="사진 7 크게 보기"><img src="assets/stamps/stamp-p07.webp" alt="" loading="lazy"></button>
-        <button class="stamp wide" data-i="7" style="--r:0.9deg" aria-label="사진 8 크게 보기"><img src="assets/stamps/stamp-p08.webp" alt="" loading="lazy"></button>
+        <button class="stamp" data-i="7" style="--r:0.9deg" aria-label="사진 8 크게 보기"><img src="assets/stamps/stamp-p08.webp" alt="" loading="lazy"></button>
         <button class="stamp" data-i="8" style="--r:2.0deg" aria-label="사진 9 크게 보기"><img src="assets/stamps/stamp-p09.webp" alt="" loading="lazy"></button>
         <button class="stamp" data-i="9" style="--r:-1.7deg" aria-label="사진 10 크게 보기"><img src="assets/stamps/stamp-p10.webp" alt="" loading="lazy"></button>
         <button class="stamp" data-i="10" style="--r:-1.6deg" aria-label="사진 11 크게 보기"><img src="assets/stamps/stamp-p11.webp" alt="" loading="lazy"></button>
         <button class="stamp" data-i="11" style="--r:1.9deg" aria-label="사진 12 크게 보기"><img src="assets/stamps/stamp-p12.webp" alt="" loading="lazy"></button>
-        <button class="stamp wide" data-i="12" style="--r:-1.4deg" aria-label="사진 13 크게 보기"><img src="assets/stamps/stamp-p13.webp" alt="" loading="lazy"></button>
+        <button class="stamp" data-i="12" style="--r:-1.4deg" aria-label="사진 13 크게 보기"><img src="assets/stamps/stamp-p13.webp" alt="" loading="lazy"></button>
         <button class="stamp" data-i="13" style="--r:1.2deg" aria-label="사진 14 크게 보기"><img src="assets/stamps/stamp-p14.webp" alt="" loading="lazy"></button>
         <button class="stamp" data-i="14" style="--r:-2.1deg" aria-label="사진 15 크게 보기"><img src="assets/stamps/stamp-p15.webp" alt="" loading="lazy"></button>
         <button class="stamp" data-i="15" style="--r:0.8deg" aria-label="사진 16 크게 보기"><img src="assets/stamps/stamp-p16.webp" alt="" loading="lazy"></button>
         <button class="stamp" data-i="16" style="--r:-1.2deg" aria-label="사진 17 크게 보기"><img src="assets/stamps/stamp-p17.webp" alt="" loading="lazy"></button>
-        <button class="stamp wide" data-i="17" style="--r:1.3deg" aria-label="사진 18 크게 보기"><img src="assets/stamps/stamp-p18.webp" alt="" loading="lazy"></button>
+        <button class="stamp" data-i="17" style="--r:1.3deg" aria-label="사진 18 크게 보기"><img src="assets/stamps/stamp-p18.webp" alt="" loading="lazy"></button>
         <button class="stamp" data-i="18" style="--r:2.0deg" aria-label="사진 19 크게 보기"><img src="assets/stamps/stamp-p19.webp" alt="" loading="lazy"></button>
         <button class="stamp" data-i="19" style="--r:-1.7deg" aria-label="사진 20 크게 보기"><img src="assets/stamps/stamp-p20.webp" alt="" loading="lazy"></button>
         <button class="stamp" data-i="20" style="--r:-1.6deg" aria-label="사진 21 크게 보기"><img src="assets/stamps/stamp-p21.webp" alt="" loading="lazy"></button>
         <button class="stamp" data-i="21" style="--r:1.9deg" aria-label="사진 22 크게 보기"><img src="assets/stamps/stamp-p22.webp" alt="" loading="lazy"></button>
         <button class="stamp" data-i="22" style="--r:1.2deg" aria-label="사진 23 크게 보기"><img src="assets/stamps/stamp-p23.webp" alt="" loading="lazy"></button>
         <button class="stamp" data-i="23" style="--r:-2.1deg" aria-label="사진 24 크게 보기"><img src="assets/stamps/stamp-p24.webp" alt="" loading="lazy"></button>
-        <button class="stamp wide" data-i="24" style="--r:1.6deg" aria-label="사진 25 크게 보기"><img src="assets/stamps/stamp-p25.webp" alt="" loading="lazy"></button>
+        <button class="stamp" data-i="24" style="--r:1.6deg" aria-label="사진 25 크게 보기"><img src="assets/stamps/stamp-p25.webp" alt="" loading="lazy"></button>
         <button class="stamp" data-i="25" style="--r:0.8deg" aria-label="사진 26 크게 보기"><img src="assets/stamps/stamp-p26.webp" alt="" loading="lazy"></button>
         <button class="stamp" data-i="26" style="--r:-1.2deg" aria-label="사진 27 크게 보기"><img src="assets/stamps/stamp-p27.webp" alt="" loading="lazy"></button>
       </div>
@@ -523,35 +460,35 @@ a{color:inherit;text-decoration:none}
 
     <div class="cards rv" id="cards">
       <article class="card" style="--r:3deg">
-        <div class="ph"><img src="assets/web/photos/p16.jpg" alt="" loading="lazy"></div>
-        <div class="bd">
+        <img class="paper" src="assets/web/detail-card-1.webp" alt="" loading="lazy" decoding="async">
+        <div class="txt" style="--tx:10%;--tw:80%;--ty:36%;--th:57%">
           <p class="no">01</p>
           <h3>예식 안내</h3>
-          <p><b>2027년 3월 6일 토요일 오후 12시</b><br>부천 세이브존 라비에벨 9층<br>오페라홀에서 예식을 올립니다.</p>
+          <p><b>2027년 3월 6일 토요일</b><br>오후 12시<br>부천 세이브존 라비에벨<br>9층 오페라홀</p>
         </div>
       </article>
       <article class="card" style="--r:0deg">
-        <div class="ph"><img src="assets/web/photos/p11.jpg" alt="" loading="lazy" style="object-position:50% 15%"></div>
-        <div class="bd">
+        <img class="paper" src="assets/web/detail-card-2.webp" alt="" loading="lazy" decoding="async">
+        <div class="txt" style="--tx:12%;--tw:76%;--ty:36%;--th:52%">
           <p class="no">02</p>
           <h3>식사 안내</h3>
           <p>예식이 끝난 뒤<br><b>9층 연회장</b>에서 식사를 함께합니다.<br>따뜻한 마음으로 맞이하겠습니다.</p>
         </div>
       </article>
       <article class="card" style="--r:-3deg">
-        <div class="ph"><img src="assets/web/photos/p12.jpg" alt="" loading="lazy" style="object-position:50% 6%"></div>
-        <div class="bd">
+        <img class="paper" src="assets/web/detail-card-3.webp" alt="" loading="lazy" decoding="async">
+        <div class="txt" style="--tx:19%;--tw:62%;--ty:15%;--th:70%">
           <p class="no">03</p>
           <h3>주차 안내</h3>
-          <p>세이브존 지하 <b>B2–B4</b>에 주차하시고<br>예식 하객은 <b>2시간 무료</b>입니다.<br>주차요원의 안내를 받아 주세요.</p>
+          <p>세이브존 지하 <b>B2–B4</b><br>예식 하객 <b>2시간 무료</b><br>주차요원의 안내를<br>받아 주세요.</p>
         </div>
       </article>
       <article class="card" style="--r:0deg">
-        <div class="ph"><img src="assets/web/photos/p02.jpg" alt="" loading="lazy" style="object-position:50% 14%"></div>
-        <div class="bd">
+        <img class="paper" src="assets/web/detail-card-4.webp" alt="" loading="lazy" decoding="async">
+        <div class="txt tight" style="--tx:24%;--tw:52%;--ty:26%;--th:48%">
           <p class="no">04</p>
           <h3>예식 시작</h3>
-          <p>예식은 <b>12시 정각</b>에 시작합니다.<br>조금 서둘러 오셔서<br>여유롭게 자리를 찾아 주세요.</p>
+          <p>예식은 <b>12시 정각</b>에<br>시작합니다. 조금 서둘러<br>오셔서 여유롭게<br>자리를 찾아 주세요.</p>
         </div>
       </article>
     </div>
